@@ -2,9 +2,14 @@ module github.com/hpware/tui_sshd_about_me/v2
 
 go 1.25.5
 
-require charm.land/bubbletea/v2 v2.0.0
+require (
+	charm.land/bubbletea/v2 v2.0.0
+	github.com/gliderlabs/ssh v0.3.8
+	golang.org/x/crypto v0.31.0
+)
 
 require (
+	github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be // indirect
 	github.com/charmbracelet/colorprofile v0.4.1 // indirect
 	github.com/charmbracelet/ultraviolet v0.0.0-20260205113103-524a6607adb8 // indirect
 	github.com/charmbracelet/x/ansi v0.11.6 // indirect
